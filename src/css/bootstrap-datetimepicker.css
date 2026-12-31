@@ -28,7 +28,7 @@
 
 @media (min-width: 768px) { /* Phone */
     .bootstrap-datetimepicker-widget.dropdown-menu.timepicker-sbs {
-        width: 38em;
+        width: 37em;
     }
 }
 
